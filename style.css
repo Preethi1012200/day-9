@@ -1,0 +1,165 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f1f5f9;
+    color: #1e293b;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background: white;
+}
+
+.navbar nav {
+    display: flex;
+    gap: 25px;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: #1e293b;
+}
+
+.hero {
+    text-align: center;
+    padding: 80px 20px;
+    background: #dbeafe;
+}
+
+.hero h1 {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+button {
+    background: #2563eb;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+#features {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.features {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 25px;
+}
+
+.features div {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+#pricing {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.billing-toggle {
+    margin: 25px 0;
+}
+
+.billing-toggle button {
+    background: #cbd5e1;
+    color: #1e293b;
+    margin: 5px;
+}
+
+.billing-toggle button.active {
+    background: #2563eb;
+    color: white;
+}
+
+.promo-box {
+    margin-bottom: 35px;
+}
+
+.promo-box input {
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+}
+
+#message {
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+.pricing-container {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 25px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.plan {
+    position: relative;
+    background: white;
+    padding: 35px 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.plan h3 {
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+.plan h2 {
+    color: #2563eb;
+    margin-bottom: 20px;
+}
+
+.plan p {
+    margin: 15px 0;
+}
+
+.plan button {
+    margin-top: 15px;
+}
+
+.popular {
+    border: 2px solid #2563eb;
+}
+
+.badge {
+    position: absolute;
+    top: 0;
+    right: 0;
+    background: #2563eb;
+    color: white;
+    padding: 7px 12px;
+    border-radius: 0 10px 0 10px;
+}
+
+footer {
+    text-align: center;
+    background: #1e293b;
+    color: white;
+    padding: 25px;
+    margin-top: 40px;
+}
+
+@media (min-width: 768px) {
+    .pricing-container {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
